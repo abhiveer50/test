@@ -1,6 +1,6 @@
 # Sample Project
 
-Welcome! This is a sample project README.
+Welcome!
 
 ## Overview
 
